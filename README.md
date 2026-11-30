@@ -1,3 +1,8 @@
+> [!WARNING]
+>
+> Gson is in maintenance mode, so this project to make it work with JavaFX classes is no longer maintained.
+> The repository is now archived. If you would like to move this project forward, feel free to fork it, it's MIT :)
+
 # FX Gson
 
 [![Maven central version](https://img.shields.io/maven-central/v/org.hildan.fxgson/fx-gson.svg)](http://mvnrepository.com/artifact/org.hildan.fxgson/fx-gson)
